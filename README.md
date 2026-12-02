@@ -56,6 +56,32 @@ The project uses the Building Data Genome Project 2 (BDG2) dataset, containing h
 
 Dataset source: https://github.com/buds-lab/building-data-genome-project-2
 
+
+### Dataset Attribution and Licence
+
+**Original research:** Miller et al. (2020).
+The Building Data Genome Project 2, energy meter
+data from the ASHRAE Great Energy Predictor III
+competition. Scientific Data, 7, 368.
+
+- [Research publication](https://doi.org/10.1038/s41597-020-00712-x)
+- [Original dataset repository](https://github.com/buds-lab/building-data-genome-project-2)
+- [Creative Commons Attribution-ShareAlike 4.0 Licence](https://creativecommons.org/licenses/by-sa/4.0/)
+- [Original licence notice](https://github.com/buds-lab/building-data-genome-project-2/blob/master/LICENSE)
+
+The electricity and building metadata have been
+transformed for analytical purposes, including data
+cleaning, unpivoting, dimensional modelling and
+KPI calculation.
+
+The original data and adapted dataset embedded in
+the Power BI report are distributed under CC BY-SA
+4.0. Original attribution and applicable licence
+notices are retained.
+
+This independent portfolio project is not affiliated
+with or endorsed by the original dataset creators.
+
 ### Dataset Characteristics
 
 | Characteristic                            |      Value |
