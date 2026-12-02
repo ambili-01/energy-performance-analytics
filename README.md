@@ -495,15 +495,27 @@ python validation/precision_investigation.py
 
 ### 5. Open the Power BI Dashboard
 
-Open:
 
-```text
-dashboard/Building_Energy_Performance_Analysis.pbix
-```
 
-Use Power BI Desktop to explore the interactive dashboard.
+### Configuring the Power BI Data Source
 
-Update the Power Query data source paths to your local dataset location before refreshing the model.
+The Power BI report uses a central `DataFolderPath` parameter to manage its source file locations.
+
+To refresh the report on another computer:
+
+1. Download the original BDG2 electricity and metadata datasets.
+2. Place `electricity.csv` and `metadata.csv` inside the `data/raw/` directory.
+3. Open `dashboard/Building_Energy_Performance_Analysis.pbix` in Power BI Desktop.
+4. Navigate to **Home → Transform data → Manage Parameters**.
+5. Update `DataFolderPath` to the absolute path of your local `data/raw/` directory, including the trailing backslash.
+
+   Example: `C:\Projects\energy-performance-analytics\data\raw\`
+6. Select **Close & Apply**.
+7. Refresh the report.
+
+Both the electricity and building metadata queries use this shared parameter, eliminating the need to modify individual source paths.
+
+The parameterised model was refreshed locally, and the displayed KPI results remained consistent with the previously validated results.
 
 ## Assumptions and Limitations
 
